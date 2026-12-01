@@ -232,7 +232,7 @@ export default function Home() {
         </div>
         <div className="rules-heading"><p className="eyebrow">A tener en cuenta</p><h2>Algunas Indicaciones</h2><i aria-hidden="true" /></div>
         <div className="rules-grid">
-          <article><span className="rule-icon"><Shirt /></span><h3>Código de Vestimenta</h3><p>Elegante. Reservemos el blanco y tonos similares para la novia.</p></article>
+          <article><span className="rule-icon"><Shirt /></span><h3>Código de Vestimenta</h3><p>Formal. Reservemos el blanco y tonos similares para la novia.</p></article>
           <article><span className="rule-icon"><Baby /></span><h3>Solo para Adultos</h3><p>La celebración será sin niños. Agradecemos mucho su comprensión.</p></article>
         </div>
       </section>
