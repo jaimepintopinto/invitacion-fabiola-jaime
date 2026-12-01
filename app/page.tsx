@@ -226,7 +226,7 @@ export default function Home() {
             <p className="card-kicker">Celebración</p>
             <h3>Parcelas Vista Hermosa</h3>
             <div className="venue-time"><div><strong>13</strong><span>Marzo</span></div><time dateTime="2027-03-13T19:00:00-03:00">18:30 <small>hrs</small></time></div>
-            <p className="venue-place">El Convento, Región de Valparaíso</p>
+            <p className="venue-place">Parcela 12-A · El Convento, Región de Valparaíso</p>
             <a className="location-button" href="https://maps.app.goo.gl/vY4CHYDWZVgP1kfXA" target="_blank" rel="noopener noreferrer"><MapPin /> Cómo llegar</a>
           </article>
         </div>
