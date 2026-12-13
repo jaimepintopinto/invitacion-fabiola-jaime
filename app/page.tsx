@@ -257,7 +257,7 @@ export default function Home() {
             <h2>Matri F&amp;J <span aria-hidden="true">👰🏻‍♀️🤵🏻‍♂️🎉</span></h2>
             <strong>Agrega 3 canciones que no pueden faltar 🎉</strong>
             <small>Fabiola &amp; Jaime</small>
-            <a href="https://open.spotify.com/playlist/0qE5rt0bfP8TbIggpMT66o?si=KkleIbJMTfqq5V2mDBb6fQ&utm_source=copy-link&pi=_Slo5WvhRCyMZ" target="_blank" rel="noopener noreferrer">
+            <a href="https://open.spotify.com/playlist/0qE5rt0bfP8TbIggpMT66o?si=YnikcGQuTaK1JMSbLZa2bw&utm_source=copy-link&pt=f68d55616eb455002c165ac95bd18b58&pi=myV2oMSPRu22g" target="_blank" rel="noopener noreferrer">
               <ListMusic /> Agregar canciones
             </a>
           </div>
